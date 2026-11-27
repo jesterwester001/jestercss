@@ -371,7 +371,7 @@ background: none !important; }
    
 div#lion_image {
 opacity: 1.0;
-border-radius: 50%;
+border-radius: none;
 overflow: hidden; }   
 table#player img {
 opacity: 1.0;
