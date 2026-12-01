@@ -7,6 +7,9 @@ margin-left: 25%;} }
 .xsmall {
 font-size: 14px !important; }
 
+table .table {
+    background: none !important; }
+
 #fraCaveList > div:nth-child(n) {
     width: 100% !important;
     max-width: none !important; }
