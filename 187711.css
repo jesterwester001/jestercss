@@ -57,6 +57,9 @@ background: url('https://cdn.imgchest.com/files/37c34e392cf7.png') top center fi
 background-size: 100%;
 color: #fffeb7; } }
 
+table .table {
+    background: none !important; }
+
 @media screen and (max-width: 600px){
 body {
 background: #322F30;
