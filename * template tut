@@ -613,7 +613,7 @@ DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
 content: "css template by katie (#106445) & jester (#187561)";
 color: #HEX;
 position: absolute;
-right: 13%;
+right: 15%;
 z-index: 100; }
 		
 @media only screen and (max-width: 1199px) and (min-width: 992px)  {
