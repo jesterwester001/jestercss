@@ -512,7 +512,6 @@ border-radius: 0px !important; }
 /* CAVE & MOUND COVERS
 width: 240
 height: 120 (60 for half size - like the nesting banner)
-first one controls all cave slots - even empty ones.
 if you don't want these, delete this section of code.
 If you want big cave icons (like the ones here: https://images2.imgbox.com/26/21/3qjfGg8U_o.png), simply use a lioden
 bg or an image equal in size (640x500) 
@@ -521,10 +520,22 @@ beetle mounds are 130x80px
 you can copy and paste for more caves or mounds than what's provided
 */
 
+/* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
+
 div.cave-grid>img {
 content: url('https://static.lioden.com/images/items/Amusement/nestingbundle.png')!important;
 width: 75px;
 height: 75px; }
+
+/* If you want all your caves to have the same image, use this */
+
+div.cave-grid>img[src$="cavedefault.jpg"] {
+content: url('https://static.lioden.com/images/items/Other/app_gregariousmarks.png')!important;
+width: 75px;
+height: 75px; }
+
+/* If you want each of your caves to have different pictures, use these, otherwise,
+delete, make sure to fill in the 'CAVEID' section */
 
 a[href$="CAVEID"]>div.cave-grid>img {
 content: url('IMG LINK')!important;
@@ -539,23 +550,34 @@ content: url('IMG LINK')!important;
 width: 258px !important;
 height: auto !important; }
 
-
-div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('IMG LINK')!important; }
-a[href$="unsorted.php?id=USERID"]>div.cave-grid>img{
+/* This changes the image of each respective icon
+delete the width and height sections if you're using images that are 120 x 60*/
+div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 content: url('IMG LINK')!important;
 width: 75px;
-height: 75px;}
-a[href*="lionoverview.php?id=USERID"]>div.cave-grid>img {
+height: 75px; }
+div.cave-grid>img[src$="nestingbanner.png"] {
+	content: url('IMG LINK')!important; }
+div.cave-grid>img[src$="prideoverviewbanner.png"] {
 content: url('IMG LINK')!important;
 width: 75px;
 height: 75px; }
 
-a[href$="unsorted-beetles.php?id=USERID"] img {
-content:url('IMG LINK') !important;
+/* This changes unsorted beetle icon */
+
+div.mound-grid>img[src$="beetleunsorted.png"] {
+content:url('LINK') !important;
 background-size: cover;
 width: 100%;
 height: auto; } 
+/* this changes ALL beetle mounds to be the same image */
+div.mound-grid>img[src$="beetlemound.png"] {
+content:url('LINK') !important;
+background-size: cover;
+width: 100%;
+height: auto; } 
+
+/* Use this for specific mounds to be different images, just copy/paste */
 
 a[href$="mound.php?id=MOUNDID"] img {
 content:url('IMG LINK') !important;
@@ -564,13 +586,14 @@ width: 100%;
 height: auto; } 
 
 /* Codes made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329 
+Updated by Jester to reflect new image classifications
 Codes may be edited, used in commissions or for personal use
 Please do not remove credit
 if you don't want these, delete this section of code.
 */
  
 /* KING DYNASTY */
-img[src$="ancestors.jpg"] {
+img[src$="den_ancestors.png"] {
     content:url('LINK')!important;
     width:185px!important; }
  
@@ -580,12 +603,17 @@ img[src$="ancestorsfem.png"] {
     width:185px!important; }
  
 /* ACHIEVMENTS */
-img[src$="achievements.jpg"] {
+img[src$="den_achievements.png"] {
     content:url('LINK')!important;
     width:185px!important; }
  
 /* SHOWCASE */
-img[src$="showcase/banner.png"] {
+img[src$="den_showcase.png"] {
+    content:url('LINK')!important;
+    width:185px!important; }
+
+/* BEETLE BOOK */
+img[src$="den_beetlebook.png"] {
     content:url('LINK')!important;
     width:185px!important; }
 
