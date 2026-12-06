@@ -425,7 +425,7 @@ just don't use apostraphes (') in the actual text, that messes with the code
 }
 
 /* DEN ICON IMAGE REPLACEMENTS - These replace the custom images shown next to message, view trades, etc.
-if you don't want these changed, just do not edit this part. 
+if you don't want these changed, delete this section of code.
 the names are pretty self explanatory
 you can also edit these if you want to add effects to YOUR player image and don't want it to be on these images */
 
@@ -477,6 +477,7 @@ border-radius: 50%; }
 
 /* LIODEN LOGO REPLACER - You can use any image, but the 192x120 size works best.
 otherwise it can make your navbar look weird.
+if you don't want these, delete this section of code.
 192x120 */
    
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
@@ -512,6 +513,7 @@ border-radius: 0px !important; }
 width: 240
 height: 120 (60 for half size - like the nesting banner)
 first one controls all cave slots - even empty ones.
+if you don't want these, delete this section of code.
 If you want big cave icons (like the ones here: https://images2.imgbox.com/26/21/3qjfGg8U_o.png), simply use a lioden
 bg or an image equal in size (640x500) 
 you can change the sizes on the nesting, unsorted, etc, to be the same as the other sizes, as well.
@@ -564,6 +566,7 @@ height: auto; }
 /* Codes made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329 
 Codes may be edited, used in commissions or for personal use
 Please do not remove credit
+if you don't want these, delete this section of code.
 */
  
 /* KING DYNASTY */
@@ -646,6 +649,7 @@ filter: opacity(0.2) !important;}
  Codes made by Pandora #144118  
 Codes may be edited, used in commissions or for personal use
 Please do not remove credit
+if you don't want these, delete this section of code.
 */
 
 /* FOOTNOTE - MUT */
@@ -994,7 +998,7 @@ DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
 content: "css template by katie (#106445) & jester (#187561)";
 color: #HEX;
 position: absolute;
-right: 13%;
+right: 15%;
 z-index: 100; }
 		
 @media only screen and (max-width: 1199px) and (min-width: 992px)  {
