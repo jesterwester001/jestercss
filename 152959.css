@@ -1,0 +1,572 @@
+/* jester css com template
+
+credit
+Pandora #144118
+Kat  #94329
+tawny #251887
+Austin #43750 
+Bobcat (#79288)
+Tserin (#2230)
+Atticus (#198107)
+katie (#106445)
+*/
+ 
+/* FONTS - Import from Google Fonts */
+ 
+@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap');
+ 
+body {font-family: "Chelsea Market", system-ui;}
+ 
+.topbar {font-family: "Chelsea Market", system-ui;}
+ 
+.navbar {font-family: "Chelsea Market", system-ui;}
+
+/* BACKGROUNDS 
+The first one is for PC, the second is for mobile. You can also use an image in the second one
+via replacing #HEX with url('IMG LINK') center center fixed;
+BUT I recommend repeating patterns rather than full images. */
+ 
+@media screen and (min-width: 601px) { 
+body {
+background: url('https://cdn.imgchest.com/files/e9bd343954f2.jpg') center center fixed;
+background-size: 100%;
+color: #FEE7A1; } }
+
+@media screen and (max-width: 700px){
+body {
+background: url('https://cdn.imgchest.com/files/8031586381d8.jpg') center center fixed;
+background-size: cover;
+color: #FEE7A1; } }
+
+/* SCROLL BOXES */
+ 
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #162827;}
+::-webkit-scrollbar-thumb {
+background: #FEE7A1; } 
+
+/* first number is thumb, second is track, firefox only */
+:root {
+scrollbar-color: #FEE7A1 #162827 !important;
+scrollbar-width: auto;}
+ 
+/* HEADERS -
+H1 is the big header that says 'X's Den'
+H2 is not used anywhere in the default look unless you want to use it.
+H3 is used in the side bar (above the energy panel, achievement panel, etc. */
+ 
+h1 {
+color: #FEE7A1 !important;
+font-size: 64px;
+text-align: center !important;
+text-shadow: 0px 0px 5px #713E35 !important;}
+
+h2 {
+color: #FEE7A1 !important;
+font-size: 24px;}
+
+h3 {
+color: #FEE7A1 !important;
+font-size: 18px;}
+ 
+/* LINKS
+Color of links. This will affect all links on your page.
+Plan accordingly. */
+ 
+a:link,
+a:visited {
+color: #FEE7A1 !important;
+background: none !important; }
+   
+a:hover {
+color: #713E35 !important; }
+ 
+/* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
+You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
+   
+.container.main {
+background: rgba(41,50,45,0.3);
+border: 3px double #162827;
+box-shadow: none;
+border-radius: 25px; }
+.col-md-9 {
+background: none; } 
+ 
+/* TOPBAR, NAVBAR, & BREADCRUMB */
+ 
+.topbar {
+background: #162827 !important;
+color: #FEE7A1 !important;
+border: 3px double #29322C !important;
+border-radius: 25px !important;  }
+ 
+.navbar {
+background: #464e30 !important;
+color: #FEE7A1 !important;
+border-bottom: 3px double #162827 !important;
+border-radius: 25px !important;
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+}
+@media screen and (max-width: 700px) {
+    .navbar {
+        border-radius: 0px !important;
+    }
+    .topbar {
+        border-radius: 0px !important;
+    }
+}
+
+.navbar li a:hover {
+background: #464e30 !important;
+color: #713E35 !important; }
+
+/* This is mobile collapable navbar color changes.
+toggle is the button that opens the navbar
+leave .navbar-toggle background set to #HEX to have it inherit the color of the navbar
+navbar-collapse is just there to hide the white line 
+*/
+
+.navbar-toggle:hover {
+border: none !important;
+background: #C8CFA2 !important;
+}
+.navbar-toggle.collapsed {
+    border: none !important;
+}
+
+.navbar-collapse {
+box-shadow: none !important;
+border-top: none !important;
+}
+
+ 
+/* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
+
+.breadcrumb {
+background: #162827 !important;
+color: #FEE7A1 !important;
+border: 3px double #29322C !important;
+border-radius: 25px !important;} 
+.breadcrumb .active {
+color: #FEE7A1; }
+.breadcrumb .active:before {
+    color: #FEE7A1 !important;
+}
+ 
+/* ALERTS 
+.alert is all alerts, only set this one if you want all alerts to be the same color
+.alert-success is the green one you see for hunting, patrolling, etc.
+.alert-danger is red alerts, like inbox
+.alert-warning is also some other red alerts, but I can't remember which ones. keep this
+and danger the same color for best results
+(quick notice maybe? more research)*/
+ 
+.alert {
+background: #162827 !important;
+color: #FEE7A1 !important;
+border: 3px double #29322C !important;
+border-radius: 25px !important;
+text-align: center !important;  }
+ 
+
+/*COMMENT BOX 
+This is a complicated one. please read carefully
+div#CommentBox is the color of the ENTIRE BOX, without comments in it. it is also the container
+.comment is the COMMENTS THEMSELVES
+If you want the flippy floppy colors, where one is a little darker than the other, DO NOT FILL IN ANYTHING FOR
+.comment ONLY FILL IN div#commentBox
+
+.input.bad is the icon to delete comments. you will be the only one to see this
+.input.bad a is the color of the x inside of it
+*/
+
+div#commentBox {
+background: #7B936C !important;
+border: 3px double #162827 !important;
+border-radius: 25px !important;
+color: #HEX !important;}
+	
+.comment {     
+background: #HEX !important;
+border: none !important;
+border-bottom: none !important;
+border-radius: 0px !important;
+color: #HEX !important;
+text-align: center !important;}
+.text-muted { 
+color: #FEE7A1 !important; }
+.commentTag {
+    border-radius: 50% !important;
+    border: 1px solid;
+}
+
+input.bad {
+background: #FEE7A1 !important;
+color: #162827 !important;}
+input.bad a {
+color: #162827 !important; }
+
+table#player.table hr {
+display: none !important; }
+table#player.table div.xlarge { 
+margin-top: 10px !important; }
+
+ 
+/* SIDE PANELS 
+
+you can use https://www.transparenttextures.com/ to have your panel bgs, your progress bars, almost any element in your css have a texture!
+please note that the css provided by the site does NOT work on replaced images, you have to do something weird for those. */
+ 
+.panel {
+background: #464e30 !important;
+color: #FEE7A1 !important;
+border: 3px double #162827 !important;
+border-radius: 25px !important;
+box-shadow: none !important;  }
+   
+/*IMPRESSION / ALL PROGRESS Bars
+Unless you color the progress bars below, all progress bars will default
+to the colors you put here.
+Bars will also inherit the border-radius value from this one, so it's
+not needed to specify border-radius for all bars. */
+.progress-bar {
+background: #29322C !important; 
+border-radius: 0px !important; }
+
+
+
+/* This is the text that reads Energy: X% */
+.progress div {
+color: #FEE7A1 !important; }
+
+/* This is the background of the progress bars. */
+.progress {
+background:  #96a253;
+color: #995448 !important;
+border-radius: 25px !important;  }
+ 
+/* CHAT 
+i had to change this due to issues.
+.s-chat-message controls backgrounds of chat, both even and odd, odd is the first
+.s-chat-message_mention controls when you get pinged.
+.s-chat-message__pinned is the pinned message
+s-chat-message_timestamp is the text that says how recently a message was posted
+*/
+ 
+.s-chat-message:nth-child(even) {
+    background: #7B936C !important;
+    border: none !important; }
+.s-chat-message:nth-child(odd) {
+background-color: #7B936C !important; }
+.s-chat-message__pinned {
+    background: #162827 !important;
+    color: #FEE7A1 !important;
+    border: none !important; }
+.s-chat-message_timestamp {
+    color: #FEE7A1 !important; }
+
+	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+		background-color: #7B936C !important;
+		border-left: 6px solid #162827 !important;
+		color: #FEE7A1 !important;
+		border-top-right-radius: 5px !important;
+		border-bottom-right-radius: 5px !important;
+	}
+   
+div#chatMessageContainer {
+    border: none !important; }
+button#label_currentChannel {
+    background: #162827 !important;
+    color: #FEE7A1 !important;
+border: none !important;
+border-radius: 25px !important; }
+
+div#lblCharacterCounter {
+color: #FEE7A1 !important; }
+
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher, button.channelSwitcher.active {
+    background: #162827 !important;
+    color: #FEE7A1 !important;
+border: none !important;
+border-radius: 25px !important;
+box-shadow: none !important; }
+
+/* FAPA, KING DYNASTY, ETC.
+The .xsmall makes it where FAPA boxes are the same length.
+div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
+view breeding requests, view user log, and view attack history buttons */
+ 
+.feature {
+background: #464e30 !important;
+color: #FEE7A1 !important;
+border: 3px double #162827 !important;
+border-radius: 25px !important;  }
+
+div.left {
+background: #464e30 !important;
+color: #FEE7A1 !important;
+border: 3px double #162827 !important;
+border-radius: 25px !important; }
+
+.xsmall {
+font-size: 14px !important; }
+ 
+/* LION INFO 
+Table - the background behind your table. You can make this a solid color by replacing
+rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
+ 
+.table {
+background: #b0ba78;
+border: 3px double #464e30 !important;
+border-collapse: separate;
+border-radius: 25px;}
+
+.table .table, .combo-selection-parent, .combo-selection-container {
+    background: #b0ba78 !important;
+border: none !important;}
+.combo-select-row:hover {
+    background: #464e30 !important;
+}
+
+/* .top is where your king's name is displayed
+.bottom is where your number of mutations within your pride is displayed
+th is every other header on your den, like sparring table, reclaim left lions,
+edit details, etc. */
+
+.top, .bottom, th {
+background: #162827 !important;
+color: #FEE7A1 !important;
+border: none !important;
+border-radius: 25px !important; }
+.top {
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+}
+.bottom {
+    border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+}
+
+/* This removes the underline under the 'X mutations in your pride' link
+if you like it, you can just delete the code under this */
+
+.bottom a:visited, .bottom a {
+text-decoration: none !important;}
+
+/* table.left will be used by the sections on the left of the edit your details panel once open
+.inner-table .left is used by the table that displays the names of the sections of
+info about your den, like your territory, your king's stats, etc. 
+.inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
+ 
+.table .left {
+background: #29322C;
+border-radius: 0px !important; }
+
+.inner-table .left {
+background: #29322C !important;
+border-radius: 25px !important;
+border-top-right-radius: 0px !important;
+border-bottom-right-radius: 0px !important;}
+
+.inner-table .right {
+background: #49594e !important;
+border-radius: 25px !important;
+border-top-left-radius: 0px !important;
+border-bottom-left-radius: 0px !important; 
+color: #HEX !important; } 
+
+.right_odd {
+background: none !important; }
+
+/* LION AND USER AVATAR OPACITY */
+   
+div#lion_image {
+opacity: 1.0;
+border-radius: 10px;
+overflow: hidden; }   
+table#player img {
+opacity: 1.0;
+border-radius: 10px; }
+ 
+/* TEXT BOXES & BUTTONS -
+all text boxes and buttons will be whatever color you put in here
+you can separate them, just by copy and pasting names and the css code behind it
+for example, for input to be red while everything else is white, it would look like this
+input {background: red !important;}
+textarea, select, button.button, a.btn.btn-default.button {background: white !important;} */
+ 
+input, textarea, select, button.button,
+a.btn.btn-default.button {
+background: #FEE7A1 !important;
+border: none !important;
+border-radius: 25px !important;
+color: #464e30 !important;
+text-shadow: none !important; }
+ 
+/* CAVE NAMES - changes the color of of where cave names are displayed */
+ 
+.cave-grid,
+.mound-grid {
+background: #464e30 !important;
+color: #FEE7A1 !important;
+border: 3px double #162827 !important;
+border-radius: 25px !important;}
+.cave-grid:hover, .mound-grid:hover {
+    color: #995448 !important;
+}
+	
+/ * NO LINK UNDERLINE - This removes Link underlines at the links at the bottom of the page,
+and removes link underlines from edit your details */
+		
+.footer a:link, .footer a:visited, .footer a:active {
+border-bottom: none !important; }
+
+td.bottom a, th a {
+border-bottom: none !important; }
+
+/* BOXES
+do not give the box container a background.
+Box1, Box2, & Box3 can be repeated as many times as possible, just make sure you properly close them.
+box html should look like this
+<div class="boxcontainer"><div class="Box1">text</div></div>
+<div class="boxcontainer"><div class="Box3">text</div><div class="Box2">text</div></div> */
+
+.boxcontainer {
+background: none;
+height: 250px;
+padding: 0px;
+display: block;
+justify-content: center;
+transition: 1s }
+.stillcontainer {
+    background: none;
+    height: auto;
+    padding: 0px;
+    display: block;
+    justify-content: center;
+}
+   
+.Box1 {
+float: left;
+background: #464e30 !important;
+color: #FEE7A1 !important;
+border: 3px double #162827 !important;
+border-radius: 25px !important;
+padding-top: 0px;
+padding-bottom: 0px;
+padding-left: 5px;
+padding-right: 5px;
+float: left;
+height: 460px; 
+width: 55%;
+overflow: hidden;
+margin-bottom: 10px;
+transition: 1s }
+.Box1:hover {
+overflow-y: auto; }
+
+   
+.Box2 {
+float: right;
+background: #464e30 !important;
+color: #FEE7A1 !important;
+border: 3px double #162827 !important;
+border-radius: 25px !important;
+padding-top: 0px;
+padding-bottom: 0px;
+padding-left: 5px;
+padding-right: 5px;
+float: right;
+height: 150px;
+width: 44%;
+overflow: hidden;
+margin-bottom: 5px;
+transition: 1s }
+.Box2:hover {
+overflow-y: auto; }
+
+	
+.Box3 {
+float: right;
+background: #464e30 !important;
+color: #FEE7A1 !important;
+border: 3px double #162827 !important;
+border-radius: 25px !important;
+padding-top: 0px;
+padding-bottom: 0px;
+padding-left: 5px;
+padding-right: 5px;
+float: right;
+height: 150px;
+width: 44%;
+overflow: hidden;
+margin-bottom: 5px;
+transition: 1s }
+.Box3:hover {
+overflow-y: auto; }
+
+.Box4 {
+float: right;
+background: #464e30 !important;
+color: #FEE7A1 !important;
+border: 3px double #162827 !important;
+border-radius: 25px !important;
+padding-top: 0px;
+padding-bottom: 0px;
+padding-left: 5px;
+padding-right: 5px;
+float: right;
+height: 150px;
+width: 44%;
+overflow: hidden;
+margin-bottom: 10px;
+transition: 1s }   
+.Box4:hover {
+overflow-y: auto; }
+.boxcontainer h3 {
+    padding: 0px;
+    margin-top: 7px;
+    font-size: 22px;
+}
+	
+/* IF YOU WANT A CUSTOM CURSOR GO TO https://www.cursors-4u.com/
+AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
+DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
+	
+/* CREDIT - no touchy this part, the code will work just fine */
+ 
+.breadcrumb::after {
+content: "css by jester (#187561)";
+color: #HEX;
+position: absolute;
+right: 15%;
+z-index: 100; }
+		
+@media only screen and (max-width: 1199px) and (min-width: 992px)  {
+        .breadcrumb::after {
+            right: 20%;
+        }
+    }
+
+    @media only screen and (max-width: 991px) and (min-width: 768px)  {
+        .breadcrumb::after {
+            right: 20%;
+        }
+    }
+
+    @media only screen and (max-width: 767px) {
+        .breadcrumb::after {
+            right: 22%;
+        }
+    }
+
+/* Yellow Fish - https://www.cursors-4u.com/cursor/yellow-fish */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/yellow-fish-98720b85-32.webp') 32 32, auto !important;
+}
+/* End www.Cursors-4U.com Code */
