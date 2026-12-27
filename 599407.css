@@ -34,7 +34,7 @@ color: #FFF0F3; } }
 
 @media screen and (max-width: 600px){
 body {
-background: #595240;
+background: url('https://cdn.imgchest.com/files/6d435cc3fdd4.png') top center fixed;
 background-size: cover;
 color: #FFF0F3; } }
 
@@ -63,8 +63,7 @@ color: #C9184A !important;
 font-size: 64px;
     text-shadow: 0px 0px 5px #FF8FA3 !important;
 text-align: center !important;
-font-family: "Playfair Display", serif;
-animation: focus-in-contract 5s !important;}
+font-family: "Playfair Display", serif;}
 
 h2 {
 color: #FFF0F3 !important;
@@ -724,49 +723,49 @@ div.cave-grid img:hover {
     filter: grayscale(30%); }
 
 a[href$="547812"] > div.cave-grid > img {
-  content: url('https://cdn.imgchest.com/files/42e07fdbafee.png') !important;
+  content: url('https://cdn.imgchest.com/files/804d637593a9.png') !important;
     width: 100% !important;
     margin-bottom: 0px !important;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px; }
 a[href$="546799"] > div.cave-grid > img {
-  content: url('https://cdn.imgchest.com/files/def8c7b19dd9.png') !important;
+  content: url('https://cdn.imgchest.com/files/473983db0d11.png') !important;
     width: 100% !important;
     margin-bottom: 0px !important;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px; }
 a[href$="555292"] > div.cave-grid > img {
-  content: url('https://cdn.imgchest.com/files/ca6e44bd4880.png') !important;
+  content: url('https://cdn.imgchest.com/files/9209d2be44a6.png') !important;
     width: 100% !important;
     margin-bottom: 0px !important;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px; }
 a[href$="559547"] > div.cave-grid > img {
-  content: url('https://cdn.imgchest.com/files/f0b3ef72f15c.png') !important;
+  content: url('https://cdn.imgchest.com/files/b07f9d37490d.png') !important;
     width: 100% !important;
     margin-bottom: 0px !important;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px; }
 a[href$="559546"] > div.cave-grid > img {
-  content: url('https://cdn.imgchest.com/files/8fd8029e723a.png') !important;
+  content: url('https://cdn.imgchest.com/files/269b1c0deea5.png') !important;
     width: 100% !important;
     margin-bottom: 0px !important;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px; }
 a[href$="559451"] > div.cave-grid > img {
-  content: url('https://cdn.imgchest.com/files/6fa50259660d.png') !important;
+  content: url('https://cdn.imgchest.com/files/56416cd5489d.png') !important;
     width: 100% !important;
     margin-bottom: 0px !important;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px; }
 a[href$="550863"] > div.cave-grid > img {
-  content: url('https://cdn.imgchest.com/files/71155c5a2c01.png') !important;
+  content: url('https://cdn.imgchest.com/files/9e8b689f81b8.png') !important;
     width: 100% !important;
     margin-bottom: 0px !important;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px; }
 a[href$="555951"] > div.cave-grid > img {
-  content: url('https://cdn.imgchest.com/files/9a452b6d450c.png') !important;
+  content: url('https://cdn.imgchest.com/files/bb2621dacb2e.png') !important;
     width: 100% !important;
     margin-bottom: 0px !important;
     border-top-left-radius: 5px;
@@ -2096,10 +2095,10 @@ a[href$="555951"] > div.cave-grid > img {
 @keyframes flash {
   0%, 30%, 100% {
     opacity: 0;
-    box-shadow: 0 0 0vw 0vw #FFF0F3;
+    box-shadow: 0 0 0vw 0vw yellow;
   }
   5% {
     opacity: 1;
-    box-shadow: 0 0 2vw 0.4vw #FFF0F3;
+    box-shadow: 0 0 2vw 0.4vw yellow;
   }
 }
